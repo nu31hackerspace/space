@@ -430,6 +430,7 @@ useHead({
     script: [
         {
             src: 'https://events.nu31.space/gancio-events.es.js',
+            async: true,
         },
     ],
 })
