@@ -1,6 +1,6 @@
 <!--
     The yellow sections reuse the background of the product photos, so they
-    keep fixed colors (yellow + near-black) in both light and dark themes.
+    keep fixed colors (yellow + near-black) regardless of the site theme.
 -->
 <template>
     <div class="text-label-primary">

@@ -10,9 +10,6 @@
                 >
                     NU31
                 </NuxtLink>
-                <div class="flex items-center space-x-4">
-                    <ThemeSwitch />
-                </div>
             </div>
         </div>
         <slot class="min-h-screen" />

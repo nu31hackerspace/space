@@ -94,12 +94,6 @@ export default defineNuxtConfig({
                     href: 'https://nu31.space/rss.xml',
                 },
             ],
-            script: [
-                {
-                    innerHTML: `(function(){var t=localStorage.getItem('theme');if(t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme: dark)').matches)){document.documentElement.classList.add('dark')}})()`,
-                    type: 'text/javascript',
-                },
-            ],
         },
     },
 })

@@ -1,6 +1,6 @@
 <!--
     The blue sections reuse the background of the product photos, so they
-    keep fixed colors (blue + near-black) in both light and dark themes.
+    keep fixed colors (blue + near-black) regardless of the site theme.
 -->
 <template>
     <div class="text-label-primary">
