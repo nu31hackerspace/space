@@ -49,7 +49,7 @@
                                 Підтримати
                             </a>
                         </li>
-                        <li class="active">
+                        <li>
                             <NuxtLink
                                 to="/merch"
                                 @click="
