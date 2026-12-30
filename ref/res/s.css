@@ -1,0 +1,221 @@
+:root {
+    --system-ui: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+    --bg: #fff;
+    --fg: #0f0d1e;
+    --accent: #ffb013;
+    --tone1: #e5e5e5;
+    --tone2: #ccc;
+    --dark: #0f0d1e;
+}
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #0f0d1e;
+        --fg: #ddd;
+        --tone1: #14131d;
+        --tone2: #282735;
+    }
+}
+
+body {
+    font-family: var(--system-ui);
+    font-size: 16px;
+    line-height: 1.3;
+    padding: 0;
+    margin: 0;
+    background: linear-gradient(180deg,var(--tone1) 0, var(--bg) 320px) no-repeat fixed;
+    color: var(--fg);
+}
+* { font-weight: normal; }
+strong { font-weight: bold; }
+a, .link { color: var(--accent); cursor: pointer; }
+img { max-width: 100%; }
+h1 { font-size: 48px; font-weight: bold; }
+h2 { font-size: 36px; font-weight: bold; }
+address {font-style: normal;}
+.clearfix { float: none !important; clear: both !important; }
+.margin-bottom-m {margin-bottom: 32px;}
+.margin-bottom-l {margin-bottom: 80px;}
+
+.align-center {text-align: center;}
+.half-w {width: 50%;}
+.float-l{float:left;}
+.text-l {font-size: 24px;}
+
+.img-container {
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.img-container img {
+    min-width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header.top {
+    height: 180px;
+    border-bottom: var(--fg) solid 4px;
+}
+header.top .logo {
+    float: left;
+    margin-top: 32px;
+} 
+header.top nav {
+    float: left;
+    margin-top: 26px;
+}
+header.top nav ul {
+    float: left;
+    margin: 0;
+    line-height: 32px;
+    padding-right: 40px;
+}
+
+header.top nav ul li {
+    margin: 0 16px 0 0;
+    padding: 0 16px;
+    list-style: none;
+    display: inline-block;
+}
+header.top nav ul li a {
+    text-transform: uppercase;
+    font-weight: bold;
+    color: var(--fg);
+    text-decoration: none;
+}
+header.top nav ul li.active {
+    border-bottom: 4px var(--accent) solid;
+}
+header.top .statuses {
+    text-align: right;
+}
+header.top .status {
+    display: inline-block;
+    background: #3a3a3c;
+    color: white;
+    padding: 4px;
+    border-radius: 4px;
+    font-size: 12px;
+    text-transform: uppercase;
+    font-weight: bold;
+    margin: 16px 0 0 8px;
+}
+header.top .status.electricity-on {
+    background: #07bf07;
+}
+header.top .status.electricity-off {
+    background: #bf072a;
+}
+.button {
+    display:inline-block;
+    box-sizing: border-box;
+    border-radius: 8px;
+    text-decoration: none;
+    line-height: 40px;
+    height: 40px;
+    padding: 0 16px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+.button.primary {
+    color: var(--dark);
+    background: var(--accent);
+}
+.button.outline {
+    border: 1px solid var(--fg);
+    color: var(--fg);
+}
+main p, main h1, main h2, main .contain, main .grey-block {
+    padding: 0 160px;
+}
+main.content h2 {
+    text-align: center;
+}
+main .grey-block {
+    background: var(--tone1);
+    padding: 24px;
+    border: var(--tone2) solid 1px;
+    border-radius: 8px;
+}
+
+.tile {
+    display: block;
+    border-radius: 8px;
+    overflow: hidden;
+    float: left;
+    box-sizing: border-box;
+    width: calc((100% / 3) - 16px);
+    height: 340px;
+    margin: 0 16px 16px 0;
+    background: var(--tone1);
+    border: var(--tone2) solid 1px;
+    text-decoration: none;
+    color: var(--fg);
+}
+.tile .img-container img {
+    height: 230px;
+}
+.tile .title-container {
+    padding: 16px;
+}
+.tile .title-container h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: bold;
+}
+.tile .title-container p {
+    margin: 0;
+    padding: 0;
+}
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(4,minmax(0,1fr));
+}
+.gallery-container img {
+    max-width: 100%;
+    width:100%;
+    height: auto;
+    object-fit: cover;
+    aspect-ratio: 1;
+    display: block;
+}
+
+footer.footer {
+    background: linear-gradient(180deg,var(--tone1) 0, var(--bg) 320px) no-repeat;
+    color: var(--fg);
+    margin: 0;
+    padding: 64px;
+}
+footer h3 {
+    font-weight: bold;
+    margin-top: 0;
+}
+footer ul {
+    padding: 0;
+}
+footer li {
+    list-style: none;
+    margin-bottom: 0.5em;
+}
+footer .col {
+    width: 25%;
+    float:left;
+    box-sizing: border-box;
+    padding-right: 48px;
+}
+footer a.icon {
+    text-decoration: none;
+    font-size: 24px;
+    margin-right: 12px;
+}
+footer .copyright {
+    border-top: 1px solid var(--fg);
+    margin-top: 40px;
+    padding-top: 12px;
+}

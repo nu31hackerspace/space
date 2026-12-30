@@ -1,7 +1,3 @@
-// Press and media coverage shown in the "Медіа про нас" section on the landing
-// page. It is static on purpose: to add an article, put it at the top of this
-// list and drop its cover image into public/img/media/.
-
 export interface MediaPost {
     title: string
     sourceUrl: string
